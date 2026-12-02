@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:42:45.519Z",
+  "updatedAt": "2026-12-02T09:31:02.094Z",
   "activities": [
     {
       "id": "strava-14712427457",
@@ -6320,6 +6320,27 @@
       "descent": null,
       "avgPower": 306,
       "maxPower": 417,
+      "laps": []
+    },
+    {
+      "id": "strava-21189334374",
+      "date": "2026-12-01T13:14:38Z",
+      "localDate": "2026-12-01",
+      "title": "Carrera de tarde",
+      "sport": "running",
+      "source": "strava",
+      "distance": 9010.8,
+      "duration": 2435,
+      "elapsed": 2435,
+      "pace": 270.23127802192926,
+      "avgHr": 145.5,
+      "maxHr": 168,
+      "avgCad": 173,
+      "maxCad": null,
+      "ascent": 15,
+      "descent": null,
+      "avgPower": 378.5,
+      "maxPower": 454,
       "laps": []
     }
   ]
