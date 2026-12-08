@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:41:04.470Z",
+  "updatedAt": "2026-12-08T20:56:56.111Z",
   "activities": [
     {
       "id": "strava-14712427457",
@@ -6383,6 +6383,48 @@
       "descent": null,
       "avgPower": 280.5,
       "maxPower": 322,
+      "laps": []
+    },
+    {
+      "id": "strava-21272261439",
+      "date": "2026-12-08T08:54:51Z",
+      "localDate": "2026-12-08",
+      "title": "Excursión de mañana",
+      "sport": "hiking",
+      "source": "strava",
+      "distance": 6071.4,
+      "duration": 5087,
+      "elapsed": 6714,
+      "pace": 837.8627664130184,
+      "avgHr": 76.5,
+      "maxHr": 117,
+      "avgCad": 52.7,
+      "maxCad": null,
+      "ascent": 166,
+      "descent": null,
+      "avgPower": null,
+      "maxPower": null,
+      "laps": []
+    },
+    {
+      "id": "strava-21274809065",
+      "date": "2026-12-08T14:42:00Z",
+      "localDate": "2026-12-08",
+      "title": "Calentar + 3x2km + enfriar",
+      "sport": "running",
+      "source": "strava",
+      "distance": 12015,
+      "duration": 3371,
+      "elapsed": 3537,
+      "pace": 280.5659592176446,
+      "avgHr": 148.9,
+      "maxHr": 168,
+      "avgCad": 171,
+      "maxCad": null,
+      "ascent": 46,
+      "descent": null,
+      "avgPower": 350.2,
+      "maxPower": 497,
       "laps": []
     }
   ]
