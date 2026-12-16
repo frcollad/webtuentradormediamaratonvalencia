@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:00:13.226Z",
+  "updatedAt": "2026-12-16T07:59:19.703Z",
   "activities": [
     {
       "id": "strava-14712427457",
@@ -6467,6 +6467,27 @@
       "descent": null,
       "avgPower": 281.4,
       "maxPower": 331,
+      "laps": []
+    },
+    {
+      "id": "strava-21357232717",
+      "date": "2026-12-15T17:28:07Z",
+      "localDate": "2026-12-15",
+      "title": "Carrera de noche",
+      "sport": "running",
+      "source": "strava",
+      "distance": 10134,
+      "duration": 3411,
+      "elapsed": 3523,
+      "pace": 336.5896980461812,
+      "avgHr": 130,
+      "maxHr": 152,
+      "avgCad": 170,
+      "maxCad": null,
+      "ascent": 32,
+      "descent": null,
+      "avgPower": 309.9,
+      "maxPower": 453,
       "laps": []
     }
   ]
