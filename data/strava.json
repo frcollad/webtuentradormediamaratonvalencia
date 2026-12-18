@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:16:51.812Z",
+  "updatedAt": "2026-12-18T19:51:16.676Z",
   "activities": [
     {
       "id": "strava-14712427457",
@@ -6488,6 +6488,27 @@
       "descent": null,
       "avgPower": 309.9,
       "maxPower": 453,
+      "laps": []
+    },
+    {
+      "id": "strava-21389068811",
+      "date": "2026-12-18T14:28:47Z",
+      "localDate": "2026-12-18",
+      "title": "Natación de tarde",
+      "sport": "swimming",
+      "source": "strava",
+      "distance": 1625,
+      "duration": 1947,
+      "elapsed": 3136,
+      "pace": 1198.1538461538462,
+      "avgHr": 106.1,
+      "maxHr": 152,
+      "avgCad": 24,
+      "maxCad": null,
+      "ascent": 0,
+      "descent": null,
+      "avgPower": null,
+      "maxPower": null,
       "laps": []
     }
   ]
