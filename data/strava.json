@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:28:00.895Z",
+  "updatedAt": "2026-12-26T18:19:35.775Z",
   "activities": [
     {
       "id": "strava-14712427457",
@@ -6572,6 +6572,27 @@
       "descent": null,
       "avgPower": 312.8,
       "maxPower": 387,
+      "laps": []
+    },
+    {
+      "id": "strava-21475446785",
+      "date": "2026-12-26T12:47:53Z",
+      "localDate": "2026-12-26",
+      "title": "Caminata de tarde",
+      "sport": "walking",
+      "source": "strava",
+      "distance": 14597,
+      "duration": 10389,
+      "elapsed": 11843,
+      "pace": 711.7215866273892,
+      "avgHr": 75.8,
+      "maxHr": 107,
+      "avgCad": 56.1,
+      "maxCad": null,
+      "ascent": 54,
+      "descent": null,
+      "avgPower": null,
+      "maxPower": null,
       "laps": []
     }
   ]
