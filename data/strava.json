@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:51:04.097Z",
+  "updatedAt": "2026-12-27T14:55:51.035Z",
   "activities": [
     {
       "id": "strava-14712427457",
@@ -6593,6 +6593,27 @@
       "descent": null,
       "avgPower": null,
       "maxPower": null,
+      "laps": []
+    },
+    {
+      "id": "strava-21481761698",
+      "date": "2026-12-27T08:01:38Z",
+      "localDate": "2026-12-27",
+      "title": "Carrera de mañana",
+      "sport": "running",
+      "source": "strava",
+      "distance": 14002.7,
+      "duration": 4211,
+      "elapsed": 4228,
+      "pace": 300.7277167974747,
+      "avgHr": 124.9,
+      "maxHr": 152,
+      "avgCad": 171,
+      "maxCad": null,
+      "ascent": 58,
+      "descent": null,
+      "avgPower": 319.7,
+      "maxPower": 437,
       "laps": []
     }
   ]
